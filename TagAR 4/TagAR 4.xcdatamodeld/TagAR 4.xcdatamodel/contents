@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="19178.1" systemVersion="21C52" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="SavedGame" representedClassName="SavedGame" syncable="YES">
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="tags" optional="YES" attributeType="Transformable" valueTransformerName="NSValueTransformer" customClassName="[[[Float]]:String]"/>
+        <attribute name="worldMap" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromDataTransformer" customClassName="ARWorldMap"/>
+    </entity>
+    <elements>
+        <element name="SavedGame" positionX="-36" positionY="45" width="128" height="74"/>
+    </elements>
+</model>
